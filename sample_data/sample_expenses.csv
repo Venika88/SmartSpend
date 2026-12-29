@@ -1,0 +1,45 @@
+Date,Category,Description,Amount,Payment Method
+2026-08-04,Education,Textbook,520.00,Cash
+2026-08-05,Bills,Mobile recharge,299.00,UPI
+2026-08-05,Food,Canteen lunch,180.00,Debit Card
+2026-08-05,Food,Groceries,580.00,UPI
+2026-08-08,Bills,Internet bill,699.00,Debit Card
+2026-08-10,Transportation,Auto fare,140.00,Debit Card
+2026-08-17,Entertainment,Movie tickets,540.00,Debit Card
+2026-08-19,Transportation,Petrol,780.00,Debit Card
+2026-08-23,Education,Printouts,110.00,Cash
+2026-08-23,Food,Restaurant dinner,1200.00,UPI
+2026-09-01,Entertainment,Concert pass,880.00,UPI
+2026-09-01,Food,Groceries,820.00,Debit Card
+2026-09-05,Bills,Mobile recharge,299.00,UPI
+2026-09-06,Food,Tea and snacks,110.00,UPI
+2026-09-08,Bills,Internet bill,699.00,Debit Card
+2026-09-08,Shopping,Amazon order,1270.00,Debit Card
+2026-09-08,Shopping,T-shirt,769.00,UPI
+2026-09-13,Food,Canteen lunch,150.00,Debit Card
+2026-09-13,Food,Restaurant dinner,730.00,UPI
+2026-09-22,Transportation,Auto fare,180.00,Cash
+2026-09-25,Transportation,Auto fare,170.00,UPI
+2026-09-30,Education,Printouts,120.00,UPI
+2026-10-05,Bills,Mobile recharge,299.00,UPI
+2026-10-05,Entertainment,Gaming credits,500.00,Debit Card
+2026-10-06,Other,Laundry,210.00,Credit Card
+2026-10-07,Transportation,Metro card recharge,320.00,Debit Card
+2026-10-08,Bills,Internet bill,699.00,Debit Card
+2026-10-12,Education,Textbook,920.00,Credit Card
+2026-10-13,Transportation,Petrol,570.00,Cash
+2026-10-15,Food,Swiggy order,310.00,Cash
+2026-10-19,Other,Gift,910.00,UPI
+2026-10-24,Healthcare,Vitamins,380.00,Cash
+2026-10-27,Food,Restaurant dinner,1020.00,Cash
+2026-10-27,Food,Restaurant dinner,1210.00,UPI
+2026-10-28,Other,Laundry,230.00,Debit Card
+2026-11-02,Education,Printouts,40.00,UPI
+2026-11-04,Healthcare,Pharmacy,230.00,Credit Card
+2026-11-04,Transportation,Metro card recharge,380.00,UPI
+2026-11-05,Bills,Mobile recharge,299.00,UPI
+2026-11-07,Food,Groceries,700.00,Cash
+2026-11-07,Food,Restaurant dinner,850.00,Debit Card
+2026-11-07,Shopping,T-shirt,939.00,Credit Card
+2026-11-08,Bills,Internet bill,699.00,Debit Card
+2026-11-09,Transportation,Petrol,680.00,UPI
